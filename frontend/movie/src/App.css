@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.plain-title {
+  font-size: 2.5rem;
+  color: rgb(249, 0, 0);
+  font-weight: bold;
+  text-transform: uppercase;
+  background-color: black;
+  padding: 10px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.search-bar-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  width: 300px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.recommend-button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  font-size: 1rem;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.recommend-button:hover {
+  background-color: darkred;
+}
+
+.error {
+  color: red;
+  font-size: 1.2rem;
+}
+
+.movie-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  overflow-x: auto;
+  padding: 20px 0;
+}
+
+.movie-card {
+  background-color: #1c1c1c;
+  padding: 10px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+  transition: transform 2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-poster {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.movie-title {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: white;
+}

@@ -1,0 +1,15 @@
+# Flask==2.2.3
+# numpy==1.23.1
+# pandas==1.4.3
+# scikit-learn==1.1.2
+# flask-cors
+
+# python -m venv venv
+# Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+# .\venv\Scripts\activate
+# pip install flask numpy pandas scikit-learn flask-cors
+# flask --app .\src\app.py run
+
+#come out of venv
+#deactivate
+#http://127.0.0.1:5000/movies?movie_name=Avatar
